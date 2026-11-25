@@ -25,7 +25,7 @@ const research = [{ date: new Date('2026-06-25'), title: 'Why Language Model Cap
     </ul>
 
     <h2>Daily</h2>
-    <p class="muted">Shorter thoughts that I tried to post every day.</p>
+    <p class="muted">Shorter thoughts that I try to post every day.</p>
     <ul class="entries">
       {daily.map((p) => <li><time datetime={p.data.date.toISOString().slice(0, 10)}>{formatShortDate(p.data.date)}</time> <a href={postUrl(p)}>{p.data.title}</a></li>)}
     </ul>
